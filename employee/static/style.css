@@ -1,0 +1,145 @@
+.container {
+    margin: 80px 240px 60px 240px;
+    padding: 0px 100px 100px 100px;
+}
+
+#customers {
+    font-family: Arial, Helvetica, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+#customers td,
+#customers th {
+    border: 1px solid rgb(17, 4, 4);
+    padding: 6px;
+}
+
+#customers tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+#customers tr:hover {
+    background-color: #ddd;
+}
+
+#customers th {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    text-align: left;
+    background-color: #04AA6D;
+    color: white;
+}
+
+#customers #mid {
+    text-align: center;
+}
+
+#customers #up {
+    background-color: blue;
+    border-color: white;
+    border-radius: 5px;
+    padding: 8px;
+    color: white;
+}
+
+#customers .del {
+    background-color: red;
+    border-color: white;
+    border-radius: 5px;
+    padding: 8px;
+    color: white;
+}
+
+#customers button {
+    width: 100%;
+}
+
+.container1 #new,
+.container2 #new1 {
+    background-color: blue;
+    border: 1px solid blue;
+    border-radius: 5px;
+    padding: 8px 16px;
+    color: white;
+    font: inherit;
+}
+
+h1 {
+    color: green;
+}
+
+.container1 input {
+    padding: 8px;
+}
+
+.container2 input {
+    padding: 8px;
+}
+
+.container1 {
+    margin: 80px 240px 60px 240px;
+    padding: 0px 100px 100px 100px;
+}
+
+.container2 {
+    margin: 80px 240px 60px 240px;
+    padding: 0px 100px 100px 100px;
+}
+
+.container #new3 {
+    padding: 8px;
+    background-color: rgb(27, 24, 199);
+    color: white;
+    border-radius: 4px;
+    border-color: #04AA6D;
+}
+
+button {
+    cursor: pointer;
+    transition: opacity 0.15s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* create & update forms */
+.container1 form,
+.container2 form {
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 320px;
+}
+
+.container1 label,
+.container2 label {
+    display: block;
+    margin: 16px 0 6px;
+}
+
+.container1 input,
+.container2 input {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 24px;
+}
+
+.back {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid gray;
+    background-color: gray;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font: inherit;
+}
+
+.back:hover {
+    opacity: 0.85;
+}

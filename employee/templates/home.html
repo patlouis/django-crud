@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  {% load static %}
+  <link rel="stylesheet" href="{% static 'style.css' %}" />
+
+  <body>
+    <div class="container">
+      <h1>Employees</h1>
+      <table id="customers" border="1">
+        <thead>
+          <th>Id</th>
+          <th>Employee Name</th>
+          <th>Department</th>
+          <th colspan="2" id="mid">Action</th>
+        </thead>
+        {% for x in employees %}
+        <tr>
+          <td>{{x.employee_id}}</td>
+          <td>{{x.employee_name}}</td>
+          <td>{{x.employee_dept}}</td>
+          <td>
+            <a href="update/{{x.id}}"><button id="up">update</button></a>
+          </td>
+          <td>
+            <form
+              action="{% url 'delete_employee' x.id %}"
+              method="post"
+              onsubmit="return confirm('Delete {{ x.employee_name|escapejs }}?');"
+            >
+              {% csrf_token %}
+              <button type="submit" class="del">delete</button>
+            </form>
+          </td>
+        </tr>
+        {% endfor %}
+      </table>
+      <br /><br />
+      <a href="{% url 'create_employee' %}"
+        ><button id="new3">Add Employee</button></a
+      >
+    </div>
+  </body>
+</html>
